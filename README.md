@@ -330,7 +330,7 @@ Successfully accessed the Student Registration Application.
 
 <!-- Add Students List screenshot here -->
 
-![Students List]<img width="1919" height="1069" alt="Screenshot 2026-11-24 210630" src="https://github.com/user-attachments/assets/a03012eb-f54e-4263-9b52-38aa4f8aff09" />
+![Students List]<img width="1917" height="393" alt="Screenshot 2026-11-29 150840" src="https://github.com/user-attachments/assets/27f785ae-aa7f-445e-88fa-a4b6af4aa693" />
 
 
 ---
