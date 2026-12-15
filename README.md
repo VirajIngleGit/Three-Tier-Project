@@ -347,8 +347,6 @@ The application was accessed using the Public IP address of the Proxy Server.
 
 <img width="1917" height="393" alt="Screenshot 2026-11-29 150840" src="https://github.com/user-attachments/assets/bd16a3bc-64f4-425e-9466-60c2d2110889" />
 
-<img width="1901" height="239" alt="Screenshot 2026-11-24 211059" src="https://github.com/user-attachments/assets/11b93a0b-36a9-4f4d-aec8-469f1d712593" />
-
 
 
 
