@@ -58,7 +58,7 @@ Configured the VPC for the Three-Tier architecture.
 
 <!-- Add VPC screenshot here -->
 
-![VPC]<img width="1919" height="1079" alt="Screenshot 2026-11-24 211551" src="https://github.com/user-attachments/assets/ff498592-a5a9-47a1-a405-2a514ee18e6a" />
+![VPC]<img width="1892" height="477" alt="Screenshot 2026-11-29 150043" src="https://github.com/user-attachments/assets/766e7987-39b7-4a80-ac9d-fbd5a82f13ad" />
 
 
 ---
